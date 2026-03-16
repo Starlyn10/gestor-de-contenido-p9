@@ -1,0 +1,72 @@
+Title,Estado,Area,Modulo,Prioridad
+Acta de constitución del equipo de trabajo,Pendiente,Gestión del proyecto,M1710,Media
+Diagrama de Gantt inicial,Pendiente,Gestión del proyecto,M1710,Media
+Diagrama de Gantt revisado,Pendiente,Gestión del proyecto,M1713,Media
+Gestor de archivos web del proyecto,Pendiente,Gestión del proyecto,M1713,Media
+Actas de reunión semanales,Pendiente,Gestión del proyecto,M1710,Media
+Contenido y reparto de tareas en las actas,Pendiente,Gestión del proyecto,M1713,Media
+Generación y validación de ideas emprendedoras,Pendiente,Gestión emprendedora,M1710,Baja
+Diseño del modelo de negocio / aportación de valor,Pendiente,Gestión emprendedora,M1710,Baja
+Desarrollo del proyecto emprendedor,Pendiente,Gestión emprendedora,M1710,Baja
+Viabilidad y sostenibilidad del proyecto,Pendiente,Gestión emprendedora,M1710,Baja
+Portafolio web profesional,Pendiente,Web de portafolios,M1710,Baja
+Instalación y configuración de pfSense,Pendiente,Cortafuegos,M224,Alta
+Acceso al configurador web de pfSense desde WAN,Pendiente,Cortafuegos,M227,Alta
+Acceso a Internet desde DMZ,Pendiente,Cortafuegos,M226,Alta
+Servicio DHCP en LAN y DMZ,Pendiente,Servicios de red,M227,Alta
+Instalación de Windows Server,Pendiente,Servidor interno,M224,Alta
+Configuración DHCP para IP fija del servidor,Pendiente,Servidor interno,M227,Alta
+Instalación del directorio activo (Active Directory),Pendiente,Servidor interno,M224,Alta
+Configuración de clientes Windows y Linux,Pendiente,Clientes,M224,Alta
+Creación de usuarios y grupos,Pendiente,Seguridad y usuarios,M224,Media
+Configuración de directivas de grupo (GPO),Pendiente,Seguridad y usuarios,M226,Media
+Configuración del proxy en pfSense,Pendiente,Proxy,M227,Media
+Configuración de clientes para usar proxy,Pendiente,Proxy,M227,Media
+Instalación Linux Server en DMZ,Pendiente,Servidor externo,M224,Alta
+Configuración SSH desde WAN,Pendiente,Servidor externo,M227,Alta
+Configuración SSH con certificados,Pendiente,Servidor externo,M226,Alta
+Configuración RAID1,Pendiente,Almacenamiento,M226,Media
+Simulación de fallo RAID1,Pendiente,Almacenamiento,M226,Media
+Configuración DNS en pfSense,Pendiente,Servicios servidor externo,M227,Alta
+Instalación Apache y web del centro,Pendiente,Servicios servidor externo,M227,Alta
+Configuración HTTPS en Apache,Pendiente,Servicios servidor externo,M226,Alta
+Reglas pfSense acceso web,Pendiente,Servicios servidor externo,M226,Alta
+Configuración servidor de correo,Pendiente,Servicios servidor externo,M227,Media
+Configuración cliente web de correo,Pendiente,Servicios servidor externo,M227,Media
+Configuración NextCloud,Pendiente,Servicios servidor externo,M227,Alta
+Configuración recursos compartidos nube,Pendiente,Servicios servidor externo,M224,Media
+Creación campus virtual Moodle,Pendiente,Servicios servidor externo,M227,Media
+Configuración plataforma incidencias (osTicket),Pendiente,Servicios servidor externo,M227,Media
+Instalación Linux servidor de backups,Pendiente,Backups,M224,Media
+Configuración FTP para copias,Pendiente,Backups,M227,Media
+Configuración SFTP con certificados,Pendiente,Backups,M227,Media
+Instalación software de copias de seguridad,Pendiente,Backups,M226,Media
+Creación plan de copias de seguridad,Pendiente,Backups,M226,Media
+Configuración plan de copias y verificación,Pendiente,Backups,M224,Media
+Prueba de pérdida y recuperación de datos,Pendiente,Backups,M226,Media
+Economía circular en centro educativo,Pendiente,Plan de digitalización,M1664,Baja
+Análisis de procesos digitalizables,Pendiente,Plan de digitalización,M1664,Baja
+Plan completo de digitalización,Pendiente,Plan de digitalización,M1664,Baja
+Plano físico de la red del centro,Pendiente,Infraestructura de red,M1713,Media
+Plano físico de aula,Pendiente,Infraestructura de red,M1713,Media
+Simulación de red en Packet Tracer,Pendiente,Infraestructura de red,M227,Alta
+Diseño del rack,Pendiente,Hardware,M1664,Media
+Elección del SAI enrackable,Pendiente,Hardware,M226,Media
+Sistema Arduino temperatura y humedad,Pendiente,Control ambiental,M1664,Media
+Presupuesto de infraestructura (Excel),Pendiente,Presupuesto,M1713,Media
+Modalidades de pago,Pendiente,Presupuesto,M1713,Media
+Calendario de implantación infraestructura,Pendiente,Plan de implementación,M1713,Media
+Tratamiento de datos en el centro docente,Pendiente,Protección de datos,M226,Media
+Póster comunicación cliente (inglés),Pendiente,Comunicación,M1713,Baja
+Presentación oral del póster,Pendiente,Comunicación,M1713,Baja
+E-mails atención al cliente,Pendiente,Comunicación,M1713,Baja
+Videollamada con el cliente,Pendiente,Comunicación,M1713,Baja
+Tour virtual del centro con Unity,Pendiente,Realidad virtual,M1664,Baja
+Herramienta de realidad aumentada,Pendiente,Realidad aumentada,M1664,Baja
+Memoria técnica estructura y estilo,Pendiente,Memoria final,M1713,Alta
+Memoria técnica contenidos,Pendiente,Memoria final,M1713,Alta
+Abstract en inglés de la memoria,Pendiente,Memoria final,M1713,Media
+Presentación oral del proyecto,Pendiente,Presentación final,M1713,Alta
+Defensa sistemas operativos,Pendiente,Defensa,M224,Alta
+Defensa sistemas de seguridad,Pendiente,Defensa,M226,Alta
+Defensa servicios en red,Pendiente,Defensa,M227,Alta
